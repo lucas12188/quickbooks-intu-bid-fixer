@@ -10,7 +10,10 @@ If you are a bookkeeper, CPA, or business owner and just want to fix or convert 
 
 - **[Free `.QBO` / `INTU.BID` Repair Tool](https://ofxready.com/fix-qbo-intu-bid-error)** — Drop a rejected `.QBO` or `.OFX` file to patch `<INTU.BID>`, `OFXHEADER:100`, unescaped `&` entities, and >32-character `<NAME>` overflows locally in your browser.
 - **[Free CSV to `.QBO` Web Connect Converter](https://ofxready.com/csv-to-qbo-converter)** — Convert 3-column (`Date, Description, Amount`) or 4-column (`Debit / Credit`) CSV spreadsheets into valid QuickBooks Desktop & Online `.QBO` files (`USD`, `CAD`, `GBP`, `AUD`, `EUR`).
-- **[PDF Bank & Credit Card Statement to `.QBO` & Xero CSV Converter](https://ofxready.com)** — Extract historical or scanned paper PDF statements with automatic `Opening + Credits − Debits = Ending Balance` mathematical verification (no recurring subscription).
+- **[QuickBooks `<INTU.BID>` Bank Code Lookup Directory (2026 `fidir.txt`)](https://ofxready.com/intu-bid-lookup)** — Search active Intuit Bank IDs (Chase, BofA, Amex, Citi, Capital One, Canadian banks, universal `3000`) before importing.
+- **[Free CSV, Excel & OFX/QFX to QuickBooks `.IIF` Converter](https://ofxready.com/csv-to-iif-converter)** — Turn spreadsheets or `.QFX`/`.OFX` downloads into balanced `!TRNS` / `!SPL` QuickBooks Desktop `.IIF` files in the browser.
+- **[QuickBooks Error OL-222 / OL-221 Fixer](https://ofxready.com/quickbooks-error-ol-222-fix)** & **[Web Connect Discontinued Recovery](https://ofxready.com/quickbooks-web-connect-discontinued)** — Targeted troubleshooting guides with live repair tools.
+- **[PDF Bank & Credit Card Statement to `.QBO` & Xero CSV Converter](https://ofxready.com)** — Extract historical or scanned paper PDF statements (including [Novo](https://ofxready.com/banks/novo-pdf-to-qbo), [Apple Card](https://ofxready.com/banks/apple-card-pdf-to-qbo), [RBC Canada](https://ofxready.com/banks/rbc-canada-pdf-to-qbo), and [Xero CSV imports](https://ofxready.com/import-pdf-bank-statement-into-xero)) with automatic `Opening + Credits − Debits = Ending Balance` mathematical verification (no recurring subscription).
 
 ---
 
