@@ -4,16 +4,29 @@ Fix the **"QuickBooks is unable to verify the Financial Institution information 
 
 ---
 
-## Instant Browser Utilities (No Install · 100% Client-Side)
+## Which QuickBooks import problem are you solving?
 
-If you are a bookkeeper, CPA, or business owner and just want to fix or convert a statement file immediately:
+### QuickBooks rejected a file, or you have a spreadsheet
 
+The repair and spreadsheet tools below process your files locally in the browser.
+
+- **[Look up a QuickBooks `INTU.BID` bank code](https://ofxready.com/intu-bid-lookup)** — Search by bank name or number and check the result against your institution before editing a copy of your file.
 - **[Free `.QBO` / `INTU.BID` Repair Tool](https://ofxready.com/fix-qbo-intu-bid-error)** — Drop a rejected `.QBO` or `.OFX` file to patch `<INTU.BID>`, `OFXHEADER:100`, unescaped `&` entities, and >32-character `<NAME>` overflows locally in your browser.
-- **[Free CSV to `.QBO` Web Connect Converter](https://ofxready.com/csv-to-qbo-converter)** — Convert 3-column (`Date, Description, Amount`) or 4-column (`Debit / Credit`) CSV spreadsheets into valid QuickBooks Desktop & Online `.QBO` files (`USD`, `CAD`, `GBP`, `AUD`, `EUR`).
-- **[QuickBooks `<INTU.BID>` Bank Code Lookup Directory (2026 `fidir.txt`)](https://ofxready.com/intu-bid-lookup)** — Search active Intuit Bank IDs (Chase, BofA, Amex, Citi, Capital One, Canadian banks, universal `3000`) before importing.
-- **[Free CSV, Excel & OFX/QFX to QuickBooks `.IIF` Converter](https://ofxready.com/csv-to-iif-converter)** — Turn spreadsheets or `.QFX`/`.OFX` downloads into balanced `!TRNS` / `!SPL` QuickBooks Desktop `.IIF` files in the browser.
 - **[QuickBooks Error OL-222 / OL-221 Fixer](https://ofxready.com/quickbooks-error-ol-222-fix)** & **[Web Connect Discontinued Recovery](https://ofxready.com/quickbooks-web-connect-discontinued)** — Targeted troubleshooting guides with live repair tools.
-- **[PDF Bank & Credit Card Statement to `.QBO` & Xero CSV Converter](https://ofxready.com)** — Extract historical or scanned paper PDF statements (including [Novo](https://ofxready.com/banks/novo-pdf-to-qbo), [Apple Card](https://ofxready.com/banks/apple-card-pdf-to-qbo), [RBC Canada](https://ofxready.com/banks/rbc-canada-pdf-to-qbo), and [Xero CSV imports](https://ofxready.com/import-pdf-bank-statement-into-xero)) with automatic `Opening + Credits − Debits = Ending Balance` mathematical verification (no recurring subscription).
+- **[Free CSV to `.QBO` Web Connect Converter](https://ofxready.com/csv-to-qbo-converter)** — Convert 3-column (`Date, Description, Amount`) or 4-column (`Debit / Credit`) CSV spreadsheets into valid QuickBooks Desktop & Online `.QBO` files (`USD`, `CAD`, `GBP`, `AUD`, `EUR`).
+- **[Free CSV, Excel & OFX/QFX to QuickBooks `.IIF` Converter](https://ofxready.com/csv-to-iif-converter)** — Turn spreadsheets or `.QFX`/`.OFX` downloads into balanced `!TRNS` / `!SPL` QuickBooks Desktop `.IIF` files in the browser.
+
+### Missing months of bank feeds and only PDF statements left?
+
+First check whether your bank still offers a free QBO or CSV download for the missing dates. If it does, use that file and check for overlap with transactions already in your register.
+
+If all you have is a set of PDFs, [estimate the cost of combining monthly bank statements into one QBO file](https://ofxready.com/convert-multiple-bank-statements-to-qbo?utm_source=github&utm_medium=referral&utm_campaign=catchup). Choose **3-Month Merge** to review 16 fictional transactions and try a free five-row sample. Both the estimate and the demo work without uploading client files.
+
+- **Cost:** $9 buys 10 credits with no subscription. Each PDF uses one credit per 20 pages or part thereof, calculated separately. Three 10-page statements use three credits.
+- **Before importing:** Keep accounts and currencies separate. Compare the row count, deposits and withdrawals with the originals. Two missing transactions of equal and opposite amounts can leave the ending balance unchanged.
+- **Privacy:** The [OFXReady PDF converter](https://ofxready.com) sends statement data to the server for processing. Review the [data handling policy](https://ofxready.com/privacy) before uploading client documents.
+
+More guides for [Novo](https://ofxready.com/banks/novo-pdf-to-qbo), [Apple Card](https://ofxready.com/banks/apple-card-pdf-to-qbo), [RBC Canada](https://ofxready.com/banks/rbc-canada-pdf-to-qbo), and [Xero CSV imports](https://ofxready.com/import-pdf-bank-statement-into-xero).
 
 ---
 
