@@ -22,6 +22,9 @@ First check whether your bank still offers a free QBO or CSV download for the mi
 
 If all you have is a set of PDFs, [estimate the cost of combining monthly bank statements into one QBO file](https://ofxready.com/convert-multiple-bank-statements-to-qbo?utm_source=github&utm_medium=referral&utm_campaign=catchup). Choose **3-Month Merge** to review 16 fictional transactions and try a free five-row sample. Both the estimate and the demo work without uploading client files.
 
+
+**Free reconciliation worksheet:** [Check each month’s row count, money in and money out before importing](./guides/pdf-statement-reconciliation/pdf-bank-statement-reconciliation.md). The worked example shows how two missing rows can leave the closing balance unchanged. Includes a blank CSV to use locally, without uploading anything.
+
 - **Cost:** $9 buys 10 credits with no subscription. Each PDF uses one credit per 20 pages or part thereof, calculated separately. Three 10-page statements use three credits.
 - **Before importing:** Keep accounts and currencies separate. Compare the row count, deposits and withdrawals with the originals. Two missing transactions of equal and opposite amounts can leave the ending balance unchanged.
 - **Privacy:** The [OFXReady PDF converter](https://ofxready.com) sends statement data to the server for processing. Review the [data handling policy](https://ofxready.com/privacy) before uploading client documents.

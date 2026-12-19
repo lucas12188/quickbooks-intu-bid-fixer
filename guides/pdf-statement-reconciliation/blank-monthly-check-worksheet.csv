@@ -1,0 +1,2 @@
+period,case,currency,source_opening,source_money_in,source_money_out,source_rows,source_closing,extracted_money_in,extracted_money_out,extracted_rows,computed_closing,closing_difference,money_in_difference,money_out_difference,row_count_difference,review_notes
+,,,,,,,,,,,,,,,,

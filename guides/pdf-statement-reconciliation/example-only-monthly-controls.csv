@@ -1,0 +1,5 @@
+period,case,currency,source_opening,source_money_in,source_money_out,source_rows,source_closing,extracted_money_in,extracted_money_out,extracted_rows,computed_closing,closing_difference,money_in_difference,money_out_difference,row_count_difference,review_notes
+2025-10,complete,USD,1000.00,280.00,110.00,5,1170.00,280.00,110.00,5,1170.00,0.00,0.00,0.00,0,Controls agree; still review rows.
+2025-10,two_missing_rows,USD,1000.00,280.00,110.00,5,1170.00,250.00,80.00,3,1170.00,0.00,-30.00,-30.00,-2,Do not import; compare original October rows.
+2025-11,complete,USD,1170.00,125.00,205.00,2,1090.00,125.00,205.00,2,1090.00,0.00,0.00,0.00,0,Opening equals October closing.
+2025-12,complete,USD,1090.00,200.00,90.00,2,1200.00,200.00,90.00,2,1200.00,0.00,0.00,0.00,0,Opening equals November closing.
